@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprout – Support</title>
+<style>
+  :root {
+    --brand: #4c8e67; --forest: #284a38; --cream: #f9f6ef; --card: #fffef8; --text: #2b2b26; --muted: #6b6b60;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --brand: #73bd88; --forest: #bedfca; --cream: #12140f; --card: #222521; --text: #ecece6; --muted: #a0a094; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--cream); color: var(--text);
+         font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, sans-serif;
+         line-height: 1.6; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+  header { display: flex; align-items: center; gap: 12px; padding: 18px 0 8px; }
+  .leaf { font-size: 28px; }
+  header h1 { font-size: 22px; color: var(--forest); margin: 0; font-weight: 800; }
+  nav a { color: var(--brand); text-decoration: none; font-weight: 600; margin-right: 16px; }
+  .card { background: var(--card); border-radius: 20px; padding: 28px 26px; margin-top: 18px;
+          box-shadow: 0 6px 18px rgba(0,0,0,0.05); }
+  h2 { color: var(--forest); font-size: 24px; margin: 0 0 10px; }
+  h3 { color: var(--forest); font-size: 17px; margin: 22px 0 6px; }
+  a { color: var(--brand); }
+  .btn { display: inline-block; background: var(--brand); color: #fff; font-weight: 700;
+         padding: 12px 22px; border-radius: 999px; text-decoration: none; margin-top: 10px; }
+  .lang-divider { border: none; border-top: 1px solid rgba(128,128,128,.25); margin: 40px 0; }
+  details { margin: 10px 0; } summary { cursor: pointer; font-weight: 600; color: var(--forest); }
+  footer { color: var(--muted); font-size: 13px; margin-top: 28px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><span class="leaf">🌱</span><h1>Sprout</h1></header>
+  <nav><a href="index.html">Support</a><a href="privacy.html">Datenschutz / Privacy</a></nav>
+
+  <div class="card">
+    <h2>🇩🇪 Support</h2>
+    <p><strong>Sprout</strong> ist eine Pflanzenpflege-App für iPhone, die deinen Gießplan an dein
+    echtes Klima anpasst — Luftfeuchtigkeit, Temperatur, Jahreszeit, Tageslicht und Regen.
+    Privat by Design: deine Daten bleiben auf deinem Gerät.</p>
+
+    <p>Fragen, Problem oder Feature-Wunsch? Schreib uns — wir antworten so schnell wie möglich:</p>
+    <a class="btn" href="mailto:anjo@wolfinger.art?subject=Sprout%20Support">✉️ anjo@wolfinger.art</a>
+
+    <h3>Häufige Fragen</h3>
+    <details><summary>Warum ändert sich mein Gießintervall?</summary>
+      <p>Das ist Sprouts Kernfunktion: Das Intervall passt sich an Luftfeuchtigkeit, Temperatur, Jahreszeit,
+      Tageslicht und Regen an. Tippe bei einer Pflanze auf „Warum dieser Plan?“, um die Begründung zu sehen.</p></details>
+    <details><summary>Sprout zeigt kein Klima an.</summary>
+      <p>Erlaube den Standortzugriff (Einstellungen → Sprout → Standort) und prüfe die Internetverbindung.
+      Alternativ kannst du in den Sprout-Einstellungen eine manuelle Luftfeuchtigkeit setzen.</p></details>
+    <details><summary>Wie lösche ich meine Daten?</summary>
+      <p>Alle Daten liegen nur auf deinem Gerät. Lösche einzelne Pflanzen in der App — oder deinstalliere
+      die App, um alles zu entfernen.</p></details>
+
+    <hr class="lang-divider">
+
+    <h2>🇬🇧 Support</h2>
+    <p><strong>Sprout</strong> is a plant-care app for iPhone that adapts your watering schedule to your
+    real climate — humidity, temperature, season, daylight and rain. Private by design: your data stays
+    on your device.</p>
+
+    <p>Questions, problems or feature requests? Drop us a line:</p>
+    <a class="btn" href="mailto:anjo@wolfinger.art?subject=Sprout%20Support">✉️ anjo@wolfinger.art</a>
+
+    <h3>FAQ</h3>
+    <details><summary>Why does my watering interval change?</summary>
+      <p>That’s Sprout’s core feature: the interval adapts to humidity, temperature, season, daylight and rain.
+      Tap “Why this schedule?” on any plant to see the reasoning.</p></details>
+    <details><summary>Sprout shows no climate data.</summary>
+      <p>Allow location access (Settings → Sprout → Location) and check your internet connection.
+      You can also set a manual humidity in Sprout’s settings.</p></details>
+    <details><summary>How do I delete my data?</summary>
+      <p>All data lives only on your device. Delete individual plants in the app — or uninstall the app
+      to remove everything.</p></details>
+  </div>
+
+  <footer>Sprout 🌱 — <a href="privacy.html">Datenschutz / Privacy</a></footer>
+</div>
+</body>
+</html>
