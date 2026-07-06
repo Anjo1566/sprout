@@ -48,7 +48,7 @@
     <ul>
       <li><strong>Deine Pflanzen, Pflege-Einträge, Notizen und Fotos</strong> – werden ausschließlich lokal auf deinem Gerät gespeichert (in der App und in der App-Gruppe für das Widget). Sie werden niemals an uns oder Dritte übertragen.</li>
       <li><strong>Fotos</strong> – wenn du ein Foto aufnimmst oder aus der Mediathek wählst, wird es nur lokal in der App gespeichert und verlässt dein Gerät nicht. <strong>Ausnahme:</strong> Wenn du die optionale Funktion „Per Foto bestimmen“ nutzt, wird genau dieses eine Foto zur Artbestimmung an <strong>Pl@ntNet</strong> (siehe unten) gesendet. Diese Funktion ist nur aktiv, wenn du in den Einstellungen freiwillig einen eigenen Pl@ntNet-API-Key hinterlegst.</li>
-      <li><strong>Standort</strong> – wenn du es erlaubst, ermittelt Sprout deine ungefähre Position (ortsgenau auf Kilometer), um das lokale Wetter abzurufen und den Gießplan an dein Klima anzupassen. Deine Koordinaten werden dazu an <strong>Open-Meteo</strong> (siehe unten) gesendet. Sie werden von uns nicht auf Servern gespeichert und nicht mit deiner Identität verknüpft.</li>
+      <li><strong>Standort</strong> – wenn du es erlaubst, ermittelt Sprout deine ungefähre Position (ortsgenau auf Kilometer), um das lokale Wetter abzurufen und den Gießplan an dein Klima anzupassen. Deine Koordinaten werden dazu über Apples Wetterdienst <strong>Apple Weather (WeatherKit)</strong> (siehe unten) verarbeitet. Sie werden von uns nicht auf Servern gespeichert und nicht mit deiner Identität verknüpft.</li>
       <li><strong>Mitteilungen</strong> – Erinnerungen werden lokal auf deinem Gerät geplant. Es werden keine Push-Server verwendet.</li>
       <li><strong>Einstellungen</strong> (z. B. Erinnerungszeit, Einheit) – lokal auf dem Gerät gespeichert.</li>
     </ul>
@@ -62,7 +62,7 @@
 
     <h3>Dienste von Drittanbietern</h3>
     <ul>
-      <li><strong>Open-Meteo</strong> (open-meteo.com) – ein freier Wetterdienst. Wenn du den Standort freigibst, werden deine Koordinaten an Open-Meteo übertragen, um Wetterdaten abzurufen. Es werden keine weiteren personenbezogenen Daten übermittelt. Datenschutz: <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a></li>
+      <li><strong>Apple Weather (WeatherKit)</strong> – der Wetterdienst von Apple Inc. Wenn du den Standort freigibst, ruft Sprout über WeatherKit Wetterdaten für deine ungefähre Position ab. Es werden keine weiteren personenbezogenen Daten übermittelt; es gelten die Datenschutzbestimmungen von Apple. Mehr: <a href="https://weatherkit.apple.com/legal-attribution.html">weatherkit.apple.com/legal-attribution.html</a> und <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
       <li><strong>Pl@ntNet</strong> (my.plantnet.org) – ein Pflanzenbestimmungsdienst. Nur wenn du die Funktion „Per Foto bestimmen“ aktiv nutzt, wird das jeweilige Foto zur Artbestimmung an Pl@ntNet gesendet. Es werden keine Kontodaten oder andere personenbezogenen Daten übermittelt. Rechtliches: <a href="https://plantnet.org/en/legal-notice/">plantnet.org/en/legal-notice</a></li>
     </ul>
 
@@ -86,7 +86,7 @@
     <ul>
       <li><strong>Your plants, care log, notes and photos</strong> – stored only locally on your device (in the app and in the App Group used by the widget). They are never transmitted to us or to third parties.</li>
       <li><strong>Photos</strong> – when you take or choose a photo, it is stored only locally in the app and does not leave your device. <strong>Exception:</strong> if you use the optional “Identify from photo” feature, that single photo is sent to <strong>Pl@ntNet</strong> (see below) to identify the species. This feature is only active if you voluntarily add your own Pl@ntNet API key in Settings.</li>
-      <li><strong>Location</strong> – if you allow it, Sprout uses your approximate location (accurate to roughly a kilometre) to fetch local weather and tailor watering to your climate. Your coordinates are sent to <strong>Open-Meteo</strong> (see below) for this. We do not store them on any server and do not link them to your identity.</li>
+      <li><strong>Location</strong> – if you allow it, Sprout uses your approximate location (accurate to roughly a kilometre) to fetch local weather and tailor watering to your climate. Your coordinates are processed through Apple’s weather service, <strong>Apple Weather (WeatherKit)</strong> (see below), for this. We do not store them on any server and do not link them to your identity.</li>
       <li><strong>Notifications</strong> – reminders are scheduled locally on your device. No push servers are used.</li>
       <li><strong>Settings</strong> (e.g. reminder time, units) – stored locally on the device.</li>
     </ul>
@@ -100,7 +100,7 @@
 
     <h3>Third-party services</h3>
     <ul>
-      <li><strong>Open-Meteo</strong> (open-meteo.com) – a free weather service. If you grant location access, your coordinates are sent to Open-Meteo to retrieve weather data. No other personal data is transmitted. Terms: <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a></li>
+      <li><strong>Apple Weather (WeatherKit)</strong> – Apple Inc.’s weather service. If you grant location access, Sprout retrieves weather data for your approximate position through WeatherKit. No other personal data is transmitted; Apple’s privacy terms apply. More: <a href="https://weatherkit.apple.com/legal-attribution.html">weatherkit.apple.com/legal-attribution.html</a> and <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
       <li><strong>Pl@ntNet</strong> (my.plantnet.org) – a plant-identification service. Only when you actively use the “Identify from photo” feature is the relevant photo sent to Pl@ntNet to identify the species. No account or other personal data is transmitted. Legal notice: <a href="https://plantnet.org/en/legal-notice/">plantnet.org/en/legal-notice</a></li>
     </ul>
 
