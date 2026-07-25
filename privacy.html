@@ -29,6 +29,11 @@
   a { color: var(--brand); }
   .lang-divider { border: none; border-top: 1px solid rgba(128,128,128,.25); margin: 40px 0; }
   strong { color: var(--forest); }
+  address { font-style: normal; }
+  .table-scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 10px 0; }
+  th, td { text-align: left; padding: 6px 10px 6px 0; border-top: 1px solid rgba(128,128,128,.25); vertical-align: top; }
+  thead th { border-top: none; color: var(--forest); }
   footer { color: var(--muted); font-size: 13px; margin-top: 28px; text-align: center; }
 </style>
 </head>
@@ -39,82 +44,178 @@
 
   <div class="card">
     <h2>🇩🇪 Datenschutzerklärung</h2>
-    <p class="stand">Stand: 2. Juli 2026</p>
-    <p>Sprout ist eine App zur Pflege deiner Zimmer- und Balkonpflanzen. Datenschutz ist uns wichtig:
+    <p class="stand">Stand: 25. Juli 2026</p>
+    <p>Sprout ist eine App zur Pflege deiner Zimmer- und Balkonpflanzen. Datenschutz ist Teil des Produkts:
     <strong>Sprout speichert deine Daten ausschließlich lokal auf deinem Gerät.</strong>
-    Es gibt keine Benutzerkonten, keine Server, keine Werbung und kein Tracking.</p>
+    Es gibt keine Benutzerkonten, keine Werbung, kein Tracking — und keine eigene Datenbank, auf der wir deine Daten speichern.</p>
 
-    <h3>Welche Daten verarbeitet Sprout?</h3>
+    <h3>Verantwortlicher</h3>
+    <address>
+    <p>Anjo Wolfinger<br>Padergross 29<br>9496 Balzers<br>Liechtenstein<br>
+    E-Mail: <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a></p>
+    </address>
+
+    <h3>Das Wichtigste in Kürze</h3>
     <ul>
-      <li><strong>Deine Pflanzen, Pflege-Einträge, Notizen und Fotos</strong> – werden ausschließlich lokal auf deinem Gerät gespeichert (in der App und in der App-Gruppe für das Widget). Sie werden niemals an uns oder Dritte übertragen.</li>
-      <li><strong>Fotos</strong> – wenn du ein Foto aufnimmst oder aus der Mediathek wählst, wird es nur lokal in der App gespeichert und verlässt dein Gerät nicht. <strong>Ausnahme:</strong> Wenn du die optionale Funktion „Per Foto bestimmen“ nutzt, wird genau dieses eine Foto zur Artbestimmung an <strong>Pl@ntNet</strong> (siehe unten) gesendet. Das Foto wird dabei über Sprouts eigenen, zustandslosen Weiterleitungsdienst (Cloudflare) an Pl@ntNet übermittelt; dort wird nichts gespeichert oder protokolliert.</li>
-      <li><strong>Standort</strong> – wenn du es erlaubst, ermittelt Sprout deine ungefähre Position (ortsgenau auf Kilometer), um das lokale Wetter abzurufen und den Gießplan an dein Klima anzupassen. Deine Koordinaten werden dazu über Apples Wetterdienst <strong>Apple Weather (WeatherKit)</strong> (siehe unten) verarbeitet. Sie werden von uns nicht auf Servern gespeichert und nicht mit deiner Identität verknüpft.</li>
-      <li><strong>Mitteilungen</strong> – Erinnerungen werden lokal auf deinem Gerät geplant. Es werden keine Push-Server verwendet.</li>
-      <li><strong>Einstellungen</strong> (z. B. Erinnerungszeit, Einheit) – lokal auf dem Gerät gespeichert.</li>
+      <li>Pflanzen, Pflege-Einträge, Notizen, Fotos und Einstellungen bleiben auf deinem Gerät.</li>
+      <li>Nur zwei Dinge verlassen es überhaupt: grob gerundete Koordinaten für den Wetterabruf (wenn du den Standort freigibst) und — nur wenn du es selbst auslöst — ein einzelnes, von Metadaten befreites Pflanzenfoto zur Artbestimmung.</li>
+      <li>Keine Analyse- oder Tracking-Dienste, keine Werbe-IDs, keine Weitergabe oder kein Verkauf von Daten.</li>
     </ul>
 
-    <h3>Wir erheben nicht</h3>
+    <h3>Daten in der App (lokal auf deinem Gerät)</h3>
     <ul>
-      <li>Keine Benutzerkonten, keine Anmeldung</li>
-      <li>Keine Analyse- oder Tracking-Dienste, keine Werbe-IDs</li>
-      <li>Keine Weitergabe oder Verkauf von Daten</li>
+      <li><strong>Pflanzen, Pflege-Einträge, Notizen, Fotos, Einstellungen</strong> – werden ausschließlich lokal gespeichert (in der App und in der App-Gruppe für das Widget). Wir haben darauf keinen Zugriff. Sie bleiben, bis du sie in der App löschst oder die App deinstallierst. Hinweis: Wenn du selbst ein Geräte-Backup nutzt (z. B. iCloud-Backup), können App-Daten darin enthalten sein — das steuerst du über deine Apple-Einstellungen; wir haben darauf keinen Zugriff.</li>
+      <li><strong>Mitteilungen</strong> (Gieß-Erinnerungen, Frost-Warnung) – werden lokal auf deinem Gerät geplant. Es werden keine Push-Server verwendet.</li>
+      <li><strong>Kamera</strong> (Pflanzenfotos, Lichtmesser) – Bilder und Helligkeitswerte werden nur auf dem Gerät verarbeitet.</li>
     </ul>
 
-    <h3>Dienste von Drittanbietern</h3>
+    <h3>Wetter &amp; Standort (Apple WeatherKit)</h3>
+    <p>Wenn du den Standortzugriff erlaubst, ruft Sprout das lokale Wetter ab, um deinen Gießplan an dein Klima anzupassen. Übertragen werden dafür ausschließlich <strong>auf zwei Dezimalstellen gerundete Koordinaten</strong> (Genauigkeit ca. 1 km) an Apples Wetterdienst; die präzise Position bleibt auf dem Gerät. Wir speichern deine Koordinaten auf keinem Server und verknüpfen sie nicht mit deiner Identität; Wetterdaten werden nur lokal zwischengespeichert.</p>
     <ul>
-      <li><strong>Apple Weather (WeatherKit)</strong> – der Wetterdienst von Apple Inc. Wenn du den Standort freigibst, ruft Sprout über WeatherKit Wetterdaten für deine ungefähre Position ab. Es werden keine weiteren personenbezogenen Daten übermittelt; es gelten die Datenschutzbestimmungen von Apple. Mehr: <a href="https://weatherkit.apple.com/legal-attribution.html">weatherkit.apple.com/legal-attribution.html</a> und <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
-      <li><strong>Pl@ntNet</strong> (my.plantnet.org) – ein Pflanzenbestimmungsdienst. Nur wenn du die Funktion „Per Foto bestimmen“ aktiv nutzt, wird das jeweilige Foto zur Artbestimmung an Pl@ntNet gesendet. Es werden keine Kontodaten oder andere personenbezogenen Daten übermittelt. Rechtliches: <a href="https://plantnet.org/en/legal-notice/">plantnet.org/en/legal-notice</a></li>
+      <li><strong>Empfänger:</strong> Apple — für Nutzer im EWR, in der Schweiz und im Vereinigten Königreich ist Apple Distribution International Ltd. (Irland) verantwortlich; Übermittlungen an Apple Inc. (USA) stützt Apple nach eigener Angabe auf EU-Standardvertragsklauseln.</li>
+      <li><strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), erteilt über die iOS-Standortfreigabe. Du kannst sie jederzeit widerrufen: iOS-Einstellungen → Datenschutz &amp; Sicherheit → Ortungsdienste → Sprout. Ohne Standort funktioniert Sprout weiter (z. B. mit manuell gesetzter Luftfeuchtigkeit).</li>
+      <li>Mehr: <a href="https://weatherkit.apple.com/legal-attribution.html">weatherkit.apple.com/legal-attribution.html</a> · <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
     </ul>
+
+    <h3>Foto-Bestimmung (Pl@ntNet) — nur auf deine Auslösung</h3>
+    <p>Nur wenn du <strong>„Per Foto bestimmen“</strong> aktiv nutzt, wird genau dieses eine Foto zur Artbestimmung an <strong>Pl@ntNet</strong> gesendet. Vorher wird es auf deinem Gerät verkleinert und <strong>von allen Metadaten (inkl. GPS/EXIF) befreit</strong>. Bitte sende keine Fotos, auf denen Personen zu erkennen sind — für die Pflanzenbestimmung braucht es nur Blatt oder Blüte.</p>
+    <p>Der Versand läuft über <strong>Sprouts eigenen Weiterleitungsdienst</strong> (einen Cloudflare Worker). Dieser speichert keine Fotos und führt keine Protokolle über dich. Zur Missbrauchsabwehr hält er kurzzeitig (max. 24 Stunden) IP-bezogene Anfragezähler — ausschließlich im flüchtigen Arbeitsspeicher; sie werden nicht dauerhaft gespeichert, nicht protokolliert und nicht mit anderen Daten verknüpft (Rechtsgrundlage: berechtigtes Interesse am Schutz des Dienstes vor Missbrauch, Art. 6 Abs. 1 lit. f DSGVO). Cloudflare verarbeitet als Infrastrukturanbieter technisch bedingt Verbindungsdaten (z. B. IP-Adressen). Deine IP-Adresse wird <strong>nicht</strong> an Pl@ntNet weitergegeben.</p>
+    <ul>
+      <li><strong>Technischer Dienstleister (Auftragsverarbeiter):</strong> Cloudflare, Inc. (USA) — zertifiziert unter dem EU-U.S. und dem Swiss-U.S. Data Privacy Framework; es gilt Cloudflares Datenverarbeitungs-Zusatzvereinbarung (Art. 28 DSGVO).</li>
+      <li><strong>Pl@ntNet</strong> wird von französischen Forschungseinrichtungen betrieben (CIRAD, INRAE, Inria, IRD — Europäische Union). Nach den Pl@ntNet-API-Bedingungen werden übermittelte Fotos <strong>nicht gespeichert</strong>, sondern nur während der Bestimmung flüchtig verarbeitet; Pl@ntNet protokolliert Metadaten der Anfragen (Datum, Uhrzeit, Bild-URL) über Sprouts API-Konto — ohne Bezug zu dir. Es werden keine Konto- oder Identitätsdaten übermittelt.</li>
+      <li><strong>Rechtsgrundlage</strong> für die Foto-Übermittlung: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO — Bestandteil von Sprout+); die Funktion startet nie ohne dein Zutun.</li>
+      <li>Rechtliches von Pl@ntNet: <a href="https://my.plantnet.org/terms_of_use">my.plantnet.org/terms_of_use</a> · <a href="https://plantnet.org/en/privacy-policy/">plantnet.org/en/privacy-policy</a></li>
+    </ul>
+
+    <h3>Käufe (Sprout+)</h3>
+    <p>Käufe und Abonnements laufen vollständig über Apples App Store. Wir erhalten dabei keine Zahlungs- oder Identitätsdaten; die Kaufabwicklung verantwortet Apple. Die App prüft lediglich lokal, ob ein Kauf vorliegt.</p>
+
+    <h3>Support-Kontakt</h3>
+    <p>Wenn du uns schreibst, verarbeiten wir deine E-Mail-Adresse und den Inhalt deiner Nachricht, um die Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Unser Postfach liegt bei Google (Gmail; Google Ireland Ltd. bzw. Google LLC, USA — zertifiziert unter dem EU-U.S. und dem Swiss-U.S. Data Privacy Framework). Support-Mails löschen wir, sobald sie für die Bearbeitung nicht mehr benötigt werden.</p>
+
+    <h3>Diese Website</h3>
+    <p>Diese Seiten werden bei <strong>GitHub Pages</strong> (GitHub, Inc., USA — zertifiziert unter dem EU-U.S. und dem Swiss-U.S. Data Privacy Framework) gehostet. GitHub protokolliert beim Abruf technisch bedingt deine IP-Adresse aus Sicherheitsgründen (Details: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>). Rechtsgrundlage: unser berechtigtes Interesse an einer sicheren, effizienten Bereitstellung der Website (Art. 6 Abs. 1 lit. f DSGVO). Die Seiten selbst setzen keine Cookies, laden keine externen Inhalte und enthalten kein Tracking.</p>
+
+    <h3>Empfänger &amp; Drittlandübermittlungen (Übersicht)</h3>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th>Empfänger</th><th>Zweck</th><th>Land</th><th>Garantie</th></tr></thead>
+      <tbody>
+        <tr><td>Apple (Apple Distribution International Ltd. / Apple Inc.)</td><td>Wetter, App Store</td><td>Irland / USA</td><td>EU-Standardvertragsklauseln (lt. Apple)</td></tr>
+        <tr><td>Cloudflare, Inc.</td><td>Foto-Weiterleitung, Missbrauchsschutz</td><td>USA (weltweites Netz)</td><td>EU-U.S. &amp; Swiss-U.S. Data Privacy Framework</td></tr>
+        <tr><td>Pl@ntNet (CIRAD, INRAE, Inria, IRD)</td><td>Artbestimmung</td><td>Frankreich (EU)</td><td>— (keine Drittlandübermittlung)</td></tr>
+        <tr><td>GitHub, Inc.</td><td>Website-Hosting</td><td>USA</td><td>EU-U.S. &amp; Swiss-U.S. Data Privacy Framework</td></tr>
+        <tr><td>Google (Gmail)</td><td>Support-Postfach</td><td>Irland / USA</td><td>EU-U.S. &amp; Swiss-U.S. Data Privacy Framework</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Für Nutzer in der <strong>Schweiz</strong>: Personenbezogene Daten können in die oben genannten Staaten (USA, Frankreich, Irland) gelangen; für US-Empfänger bestehen die genannten Garantien im Sinne des schweizerischen Datenschutzgesetzes (Swiss-U.S. DPF bzw. Standardvertragsklauseln).</p>
 
     <h3>Deine Rechte</h3>
-    <p>Da alle Daten lokal liegen, hast du jederzeit die volle Kontrolle: Du kannst Pflanzen und Einträge in der App löschen oder die App deinstallieren, um alle Daten zu entfernen. Berechtigungen (Standort, Kamera, Mitteilungen) kannst du jederzeit in den iOS-Einstellungen widerrufen.</p>
+    <p>Dir stehen die Rechte auf <strong>Auskunft</strong> (Art. 15), <strong>Berichtigung</strong> (Art. 16), <strong>Löschung</strong> (Art. 17), <strong>Einschränkung der Verarbeitung</strong> (Art. 18), <strong>Datenübertragbarkeit</strong> (Art. 20) und <strong>Widerspruch</strong> (Art. 21 DSGVO) zu. Erteilte <strong>Einwilligungen kannst du jederzeit mit Wirkung für die Zukunft widerrufen</strong> (Art. 7 Abs. 3 DSGVO), z. B. die Standortfreigabe in den iOS-Einstellungen.</p>
+    <p>Da fast alle Daten nur lokal auf deinem Gerät liegen und wir dich nicht identifizieren können (Art. 11 DSGVO), übst du die meisten Rechte direkt selbst aus: Ändere oder lösche Einträge in der App — oder deinstalliere die App, um alles zu entfernen. Für alles Weitere erreichst du uns unter <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a>.</p>
+    <p><strong>Beschwerderecht:</strong> Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren — insbesondere bei der für uns zuständigen <strong>Datenschutzstelle des Fürstentums Liechtenstein</strong>, Kirchstrasse 8, Postfach 684, 9490 Vaduz, <a href="https://www.datenschutzstelle.li">www.datenschutzstelle.li</a> — oder bei der Behörde deines gewöhnlichen Aufenthaltsorts.</p>
+
+    <h3>Keine automatisierte Entscheidungsfindung</h3>
+    <p>Es findet keine automatisierte Entscheidungsfindung im Sinne von Art. 22 DSGVO statt. Die Gießplan-Berechnung läuft lokal auf deinem Gerät und hat keine rechtliche oder vergleichbar erhebliche Wirkung.</p>
+
+    <h3>Freiwilligkeit der Bereitstellung</h3>
+    <p>Du bist weder gesetzlich noch vertraglich verpflichtet, personenbezogene Daten bereitzustellen. Ohne Standortfreigabe oder Foto-Bestimmung funktioniert Sprout weiterhin — nur eben ohne diese Zusatzfunktionen.</p>
 
     <h3>Kinder</h3>
     <p>Sprout richtet sich nicht gezielt an Kinder und erhebt wissentlich keine Daten von Kindern.</p>
 
-    <h3>Kontakt</h3>
-    <p>Fragen zum Datenschutz? Schreib uns an <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a>.</p>
+    <h3>Änderungen dieser Erklärung</h3>
+    <p>Wir passen diese Erklärung an, wenn sich die App oder die Rechtslage ändert. Es gilt die jeweils hier veröffentlichte Fassung mit ihrem Stand-Datum.</p>
 
     <hr class="lang-divider">
 
     <h2>🇬🇧 Privacy Policy</h2>
-    <p class="stand">Last updated: July 2, 2026</p>
-    <p>Sprout helps you care for your house and balcony plants. Your privacy matters:
-    <strong>Sprout stores your data only on your device.</strong> There are no user accounts, no servers, no ads, and no tracking.</p>
+    <p class="stand">Last updated: July 25, 2026</p>
+    <p>Sprout helps you care for your house and balcony plants. Privacy is part of the product:
+    <strong>Sprout stores your data only locally on your device.</strong> There are no user accounts, no ads, no tracking — and no database of ours that stores your data.</p>
 
-    <h3>What data does Sprout process?</h3>
+    <h3>Controller</h3>
+    <address>
+    <p>Anjo Wolfinger<br>Padergross 29<br>9496 Balzers<br>Liechtenstein<br>
+    Email: <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a></p>
+    </address>
+
+    <h3>The short version</h3>
     <ul>
-      <li><strong>Your plants, care log, notes and photos</strong> – stored only locally on your device (in the app and in the App Group used by the widget). They are never transmitted to us or to third parties.</li>
-      <li><strong>Photos</strong> – when you take or choose a photo, it is stored only locally in the app and does not leave your device. <strong>Exception:</strong> if you use the optional “Identify from photo” feature, that single photo is sent to <strong>Pl@ntNet</strong> (see below) to identify the species. The photo travels through Sprout’s own stateless relay (Cloudflare) to Pl@ntNet; the relay stores and logs nothing.</li>
-      <li><strong>Location</strong> – if you allow it, Sprout uses your approximate location (accurate to roughly a kilometre) to fetch local weather and tailor watering to your climate. Your coordinates are processed through Apple’s weather service, <strong>Apple Weather (WeatherKit)</strong> (see below), for this. We do not store them on any server and do not link them to your identity.</li>
-      <li><strong>Notifications</strong> – reminders are scheduled locally on your device. No push servers are used.</li>
-      <li><strong>Settings</strong> (e.g. reminder time, units) – stored locally on the device.</li>
+      <li>Plants, care log, notes, photos and settings stay on your device.</li>
+      <li>Only two things ever leave it: coarsely rounded coordinates for the weather fetch (if you grant location access) and — only when you trigger it yourself — a single, metadata-stripped plant photo for species identification.</li>
+      <li>No analytics or tracking services, no advertising identifiers, no sharing or selling of data.</li>
     </ul>
 
-    <h3>We do not collect</h3>
+    <h3>Data in the app (local on your device)</h3>
     <ul>
-      <li>No user accounts, no sign-in</li>
-      <li>No analytics or tracking services, no advertising identifiers</li>
-      <li>No sharing or selling of data</li>
+      <li><strong>Plants, care log, notes, photos, settings</strong> – stored only locally (in the app and in the App Group used by the widget). We have no access to them. They remain until you delete them in the app or uninstall the app. Note: if you use a device backup (e.g. iCloud Backup), app data may be included — you control this via your Apple settings; we have no access to it.</li>
+      <li><strong>Notifications</strong> (watering reminders, frost warning) – scheduled locally on your device. No push servers are used.</li>
+      <li><strong>Camera</strong> (plant photos, light meter) – images and brightness readings are processed on the device only.</li>
     </ul>
 
-    <h3>Third-party services</h3>
+    <h3>Weather &amp; location (Apple WeatherKit)</h3>
+    <p>If you allow location access, Sprout fetches local weather to tailor your watering schedule to your climate. For this, only <strong>coordinates rounded to two decimal places</strong> (roughly 1 km accuracy) are transmitted to Apple’s weather service; the precise position stays on your device. We do not store your coordinates on any server and do not link them to your identity; weather data is cached locally only.</p>
     <ul>
-      <li><strong>Apple Weather (WeatherKit)</strong> – Apple Inc.’s weather service. If you grant location access, Sprout retrieves weather data for your approximate position through WeatherKit. No other personal data is transmitted; Apple’s privacy terms apply. More: <a href="https://weatherkit.apple.com/legal-attribution.html">weatherkit.apple.com/legal-attribution.html</a> and <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
-      <li><strong>Pl@ntNet</strong> (my.plantnet.org) – a plant-identification service. Only when you actively use the “Identify from photo” feature is the relevant photo sent to Pl@ntNet to identify the species. No account or other personal data is transmitted. Legal notice: <a href="https://plantnet.org/en/legal-notice/">plantnet.org/en/legal-notice</a></li>
+      <li><strong>Recipient:</strong> Apple — for users in the EEA, Switzerland and the UK, the responsible entity is Apple Distribution International Ltd. (Ireland); per Apple’s privacy policy, transfers to Apple Inc. (USA) are governed by EU Standard Contractual Clauses.</li>
+      <li><strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR), given via the iOS location permission. You can revoke it at any time: iOS Settings → Privacy &amp; Security → Location Services → Sprout. Without location, Sprout keeps working (e.g. with manually set humidity).</li>
+      <li>More: <a href="https://weatherkit.apple.com/legal-attribution.html">weatherkit.apple.com/legal-attribution.html</a> · <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
     </ul>
+
+    <h3>Photo identification (Pl@ntNet) — only when you trigger it</h3>
+    <p>Only when you actively use <strong>“Identify from photo”</strong> is that single photo sent to <strong>Pl@ntNet</strong> for species identification. Before sending, it is downsized on your device and <strong>stripped of all metadata (including GPS/EXIF)</strong>. Please don’t send photos showing identifiable people — a leaf or flower is all that’s needed.</p>
+    <p>The transfer runs through <strong>Sprout’s own relay</strong> (a Cloudflare Worker). The relay stores no photos and keeps no logs about you. To prevent abuse, it briefly holds per-IP request counters (max. 24 hours) — exclusively in volatile memory; they are never persisted, logged, or linked to other data (legal basis: legitimate interest in protecting the service from abuse, Art. 6(1)(f) GDPR). As the infrastructure provider, Cloudflare technically processes connection data (e.g. IP addresses). Your IP address is <strong>not</strong> passed on to Pl@ntNet.</p>
+    <ul>
+      <li><strong>Technical service provider (processor):</strong> Cloudflare, Inc. (USA) — certified under the EU-U.S. and Swiss-U.S. Data Privacy Framework; Cloudflare’s Data Processing Addendum (Art. 28 GDPR) applies.</li>
+      <li><strong>Pl@ntNet</strong> is operated by French research institutions (CIRAD, INRAE, Inria, IRD — European Union). Per the Pl@ntNet API terms, submitted photos are <strong>not stored</strong> — they are processed only transiently during identification; Pl@ntNet logs request metadata (date, time, image URL) under Sprout’s API account — with no link to you. No account or identity data is transmitted.</li>
+      <li><strong>Legal basis</strong> for the photo transfer: performance of contract (Art. 6(1)(b) GDPR — part of Sprout+); the feature never runs without your action.</li>
+      <li>Pl@ntNet legal: <a href="https://my.plantnet.org/terms_of_use">my.plantnet.org/terms_of_use</a> · <a href="https://plantnet.org/en/privacy-policy/">plantnet.org/en/privacy-policy</a></li>
+    </ul>
+
+    <h3>Purchases (Sprout+)</h3>
+    <p>Purchases and subscriptions are handled entirely by Apple’s App Store. We receive no payment or identity data; Apple is responsible for the purchase processing. The app only checks locally whether a purchase exists.</p>
+
+    <h3>Support contact</h3>
+    <p>If you write to us, we process your email address and the content of your message to answer your request (Art. 6(1)(b) or (f) GDPR). Our mailbox is hosted by Google (Gmail; Google Ireland Ltd. / Google LLC, USA — certified under the EU-U.S. and Swiss-U.S. Data Privacy Framework). We delete support emails once they are no longer needed to handle the request.</p>
+
+    <h3>This website</h3>
+    <p>These pages are hosted on <strong>GitHub Pages</strong> (GitHub, Inc., USA — certified under the EU-U.S. and Swiss-U.S. Data Privacy Framework). For technical and security reasons, GitHub logs your IP address when you visit (details: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>). Legal basis: our legitimate interest in providing this website securely and efficiently (Art. 6(1)(f) GDPR). The pages themselves set no cookies, load no external content, and contain no tracking.</p>
+
+    <h3>Recipients &amp; international transfers (overview)</h3>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th>Recipient</th><th>Purpose</th><th>Country</th><th>Safeguard</th></tr></thead>
+      <tbody>
+        <tr><td>Apple (Apple Distribution International Ltd. / Apple Inc.)</td><td>Weather, App Store</td><td>Ireland / USA</td><td>EU Standard Contractual Clauses (per Apple)</td></tr>
+        <tr><td>Cloudflare, Inc.</td><td>Photo relay, abuse protection</td><td>USA (global network)</td><td>EU-U.S. &amp; Swiss-U.S. Data Privacy Framework</td></tr>
+        <tr><td>Pl@ntNet (CIRAD, INRAE, Inria, IRD)</td><td>Species identification</td><td>France (EU)</td><td>— (no third-country transfer)</td></tr>
+        <tr><td>GitHub, Inc.</td><td>Website hosting</td><td>USA</td><td>EU-U.S. &amp; Swiss-U.S. Data Privacy Framework</td></tr>
+        <tr><td>Google (Gmail)</td><td>Support mailbox</td><td>Ireland / USA</td><td>EU-U.S. &amp; Swiss-U.S. Data Privacy Framework</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>For users in <strong>Switzerland</strong>: personal data may reach the countries listed above (USA, France, Ireland); for US recipients, the safeguards listed above apply within the meaning of the Swiss Data Protection Act (Swiss-U.S. DPF or Standard Contractual Clauses).</p>
 
     <h3>Your rights</h3>
-    <p>Because all data stays on your device, you are always in full control: delete plants and entries in the app, or uninstall the app to remove all data. You can revoke permissions (location, camera, notifications) at any time in iOS Settings.</p>
+    <p>You have the rights of <strong>access</strong> (Art. 15), <strong>rectification</strong> (Art. 16), <strong>erasure</strong> (Art. 17), <strong>restriction of processing</strong> (Art. 18), <strong>data portability</strong> (Art. 20) and <strong>objection</strong> (Art. 21 GDPR). You can <strong>withdraw any consent at any time with effect for the future</strong> (Art. 7(3) GDPR), e.g. the location permission in iOS Settings.</p>
+    <p>Because almost all data lives only on your device and we cannot identify you (Art. 11 GDPR), you exercise most rights directly yourself: edit or delete entries in the app — or uninstall the app to remove everything. For anything else, reach us at <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a>.</p>
+    <p><strong>Right to lodge a complaint:</strong> You can complain to a data protection supervisory authority — in particular the authority responsible for us, the <strong>Data Protection Authority of the Principality of Liechtenstein (Datenschutzstelle)</strong>, Kirchstrasse 8, P.O. Box 684, 9490 Vaduz, <a href="https://www.datenschutzstelle.li">www.datenschutzstelle.li</a> — or the authority of your habitual residence.</p>
+
+    <h3>No automated decision-making</h3>
+    <p>There is no automated decision-making within the meaning of Art. 22 GDPR. The watering-schedule calculation runs locally on your device and has no legal or similarly significant effect.</p>
+
+    <h3>Voluntary provision</h3>
+    <p>You are neither legally nor contractually required to provide personal data. Without location access or photo identification, Sprout keeps working — just without those extra features.</p>
 
     <h3>Children</h3>
     <p>Sprout is not directed at children and does not knowingly collect data from children.</p>
 
-    <h3>Contact</h3>
-    <p>Privacy questions? Email us at <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a>.</p>
+    <h3>Changes to this policy</h3>
+    <p>We update this policy when the app or the legal situation changes. The version published here, with its date, applies.</p>
   </div>
 
-  <footer>Sprout 🌱 — privacy-first plant care</footer>
+  <footer>Sprout 🌱 — privacy-first plant care · <a href="index.html#impressum">Impressum / Legal notice</a></footer>
 </div>
 </body>
 </html>
