@@ -3,94 +3,201 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sprout – Support</title>
+<title>Sprout – Gießen nach deinem Klima | Pflanzenpflege-App für iPhone</title>
+<meta name="description" content="Sprout berechnet für jede Zimmerpflanze, wann sie wirklich Wasser braucht – aus Luftfeuchte, Jahreszeit und Tageslicht an deinem Standort – und erklärt jede Anpassung. 195 Arten, ohne Konto, ohne Tracking.">
+<link rel="icon" href="img/icon-512.png">
+
+<!-- Open Graph / Pinterest Rich Pins -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sprout">
+<meta property="og:title" content="Sprout – Gießen nach deinem Klima">
+<meta property="og:description" content="Pflanzenpflege-App fürs iPhone: Gießplan aus Luftfeuchte, Jahreszeit und Tageslicht – mit Begründung. 195 Arten, ohne Konto, ohne Tracking.">
+<meta property="og:url" content="https://anjo1566.github.io/sprout/">
+<meta property="og:image" content="https://anjo1566.github.io/sprout/img/pins/p10.png">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+
 <style>
   :root {
-    --brand: #4c8e67; --forest: #284a38; --cream: #f9f6ef; --card: #fffef8; --text: #2b2b26; --muted: #6b6b60;
+    --brand: #4c8e67; --brand-soft: #6bae80; --forest: #284a38; --water: #3483bd;
+    --cream: #f9f6ef; --card: #fffef8; --text: #2b2b26; --muted: #6b6b60;
+    --line: rgba(40,74,56,.12);
   }
   @media (prefers-color-scheme: dark) {
-    :root { --brand: #73bd88; --forest: #bedfca; --cream: #12140f; --card: #222521; --text: #ecece6; --muted: #a0a094; }
+    :root { --brand: #73bd88; --brand-soft: #61a878; --forest: #bedfca; --water: #73b9e8;
+            --cream: #12140f; --card: #222521; --text: #ecece6; --muted: #a0a094;
+            --line: rgba(190,223,202,.16); }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--cream); color: var(--text);
          font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, sans-serif;
-         line-height: 1.6; }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
-  header { display: flex; align-items: center; gap: 12px; padding: 18px 0 8px; }
-  .leaf { font-size: 28px; }
-  header h1 { font-size: 22px; color: var(--forest); margin: 0; font-weight: 800; }
-  nav a { color: var(--brand); text-decoration: none; font-weight: 600; margin-right: 16px; }
-  .card { background: var(--card); border-radius: 20px; padding: 28px 26px; margin-top: 18px;
-          box-shadow: 0 6px 18px rgba(0,0,0,0.05); }
-  h2 { color: var(--forest); font-size: 24px; margin: 0 0 10px; }
-  h3 { color: var(--forest); font-size: 17px; margin: 22px 0 6px; }
-  a { color: var(--brand); }
+         line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 20px 20px 72px; }
+  header { display: flex; align-items: center; gap: 12px; padding: 14px 0 6px; flex-wrap: wrap; }
+  header img.appicon { width: 40px; height: 40px; border-radius: 10px; }
+  header h1.mark { font-size: 21px; color: var(--forest); margin: 0; font-weight: 800; letter-spacing: -.01em; }
+  nav { margin-left: auto; }
+  nav a { color: var(--brand); text-decoration: none; font-weight: 600; margin-left: 18px; font-size: 15px; }
+
+  /* hero */
+  .hero { padding: 34px 0 8px; }
+  .hero h2 { font-size: clamp(34px, 6.4vw, 54px); line-height: 1.1; color: var(--forest);
+             margin: 0 0 16px; font-weight: 800; letter-spacing: -.02em; }
+  .hero p.lead { font-size: clamp(17px, 2.4vw, 20px); color: var(--muted); margin: 0 0 26px; max-width: 42em; }
+  .cta { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
   .btn { display: inline-block; background: var(--brand); color: #fff; font-weight: 700;
-         padding: 12px 22px; border-radius: 999px; text-decoration: none; margin-top: 10px; }
-  .lang-divider { border: none; border-top: 1px solid rgba(128,128,128,.25); margin: 40px 0; }
-  details { margin: 10px 0; } summary { cursor: pointer; font-weight: 600; color: var(--forest); }
-  footer { color: var(--muted); font-size: 13px; margin-top: 28px; text-align: center; }
+         padding: 14px 28px; border-radius: 999px; text-decoration: none; font-size: 17px; }
+  .btn:hover { filter: brightness(1.06); }
+  .fineprint { color: var(--muted); font-size: 14px; }
+
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+           gap: 16px; margin: 34px 0 8px; }
+  .shots img { width: 100%; border-radius: 18px; border: 1px solid var(--line); display: block; }
+
+  /* sections */
+  section { margin-top: 46px; }
+  h3 { color: var(--forest); font-size: 26px; margin: 0 0 6px; font-weight: 800; letter-spacing: -.01em; }
+  h4 { color: var(--forest); font-size: 17px; margin: 20px 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border-radius: 20px; padding: 22px 22px;
+          box-shadow: 0 6px 18px rgba(0,0,0,0.05); }
+  .card b { color: var(--forest); display: block; font-size: 17px; margin-bottom: 4px; }
+  .card span { color: var(--muted); font-size: 15px; }
+  ul.plain { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+  ul.plain li { margin: 4px 0; }
+  a { color: var(--brand); }
+  details { margin: 8px 0; } summary { cursor: pointer; font-weight: 600; color: var(--forest); }
+  details p { color: var(--muted); }
+  .lang-divider { border: none; border-top: 1px solid var(--line); margin: 34px 0; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 40px; text-align: center; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header><span class="leaf">🌱</span><h1>Sprout</h1></header>
-  <nav><a href="index.html">Support</a><a href="privacy.html">Datenschutz / Privacy</a></nav>
 
-  <div class="card">
-    <h2>🇩🇪 Support</h2>
-    <p><strong>Sprout</strong> ist eine Pflanzenpflege-App für iPhone, die deinen Gießplan an dein
-    echtes Klima anpasst — Luftfeuchtigkeit, Temperatur, Jahreszeit, Tageslicht und Regen.
-    Privat by Design: deine Daten bleiben auf deinem Gerät.</p>
+  <header>
+    <img class="appicon" src="img/icon-512.png" alt="Sprout App-Symbol">
+    <h1 class="mark">Sprout</h1>
+    <nav>
+      <a href="#funktionen">Funktionen</a>
+      <a href="#support">Support</a>
+      <a href="privacy.html">Datenschutz</a>
+    </nav>
+  </header>
 
-    <p>Fragen, Problem oder Feature-Wunsch? Schreib uns — wir antworten so schnell wie möglich:</p>
+  <div class="hero">
+    <h2>Gießen nach deinem Klima.</h2>
+    <p class="lead">Ein fester Sieben-Tage-Rhythmus geht im Winter fast immer schief. Sprout berechnet
+    für jede Zimmerpflanze, wann sie wirklich Wasser braucht — aus Luftfeuchte, Jahreszeit und
+    Tageslicht an deinem Standort — und erklärt dir jede Anpassung.</p>
+    <div class="cta">
+      <a class="btn" href="https://apps.apple.com/de/app/sprout-pflanzenpflege/id6787761266">Im App&nbsp;Store laden</a>
+      <span class="fineprint">Für iPhone · gratis, mit optionalen In-App-Käufen</span>
+    </div>
+  </div>
+
+  <div class="shots">
+    <img src="img/shots/07-dashboard.jpg" alt="Sprouts Übersicht mit Klimakarte und den heute fälligen Pflanzen" loading="lazy">
+    <img src="img/shots/08-plant-detail.jpg" alt="Pflanzendetail mit Gießplan und „Jetzt gießen“" loading="lazy">
+    <img src="img/shots/30-species-info.jpg" alt="Artenwissen zu einer Pflanze" loading="lazy">
+    <img src="img/shots/10-stats.jpg" alt="Pflegestatistik mit Wochenverlauf" loading="lazy">
+  </div>
+
+  <section id="funktionen">
+    <h3>Was Sprout macht</h3>
+    <p class="sub">Alles läuft auf dem Gerät. Nur die Wetterabfrage verlässt dein iPhone — mit auf zwei
+    Nachkommastellen gerundeten Koordinaten.</p>
+    <div class="grid">
+      <div class="card"><b>Klima-Gießplan</b><span>Der Abstand richtet sich nach Luftfeuchte,
+        Jahreszeit, Tageslänge und Temperatur an deinem Standort — nicht nach einem Kalender.</span></div>
+      <div class="card"><b>„Warum dieser Plan?“</b><span>Für jede Pflanze siehst du im Klartext,
+        welcher Faktor den Abstand gerade verkürzt oder verlängert.</span></div>
+      <div class="card"><b>195 Arten mit Pflegewissen</b><span>Lichtbedarf, Temperaturbereich,
+        Vermehrung, typische Probleme — und geprüfte Giftigkeit für Katzen und Hunde (ASPCA).</span></div>
+      <div class="card"><b>Erinnerungen, die stimmen</b><span>Mitteilungen mit Foto und Begründung,
+        direkt abhakbar. Plus Frostwarnung für Balkon- und Außenpflanzen.</span></div>
+      <div class="card"><b>Pflanzen-Doktor</b><span>Symptome antippen, wahrscheinliche Ursache mit
+        Begründung und Schritt-für-Schritt-Abhilfe bekommen. <em>Sprout+</em></span></div>
+      <div class="card"><b>Lichtmesser</b><span>Miss mit der Kamera, wie hell ein Platz wirklich ist —
+        und ob deine Pflanze dort gedeihen würde. <em>Sprout+</em></span></div>
+      <div class="card"><b>Widget, Tagebuch, Statistik</b><span>Fälligkeiten auf dem Homescreen,
+        Wachstumsfotos über die Zeit, Pflegestatistik mit Serien. Alles gratis.</span></div>
+      <div class="card"><b>Ohne Konto, ohne Tracking</b><span>Keine Anmeldung, kein Analytics,
+        keine Werbe-IDs. Deine Pflanzen bleiben auf deinem Gerät.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>Gratis — und was Sprout+ kostet</h3>
+    <p class="sub">Der Kern bleibt kostenlos: Klima-Gießplan, Erinnerungen, Artenbibliothek,
+    Pflegetagebuch und Statistik, für bis zu fünf Pflanzen.</p>
+    <div class="grid">
+      <div class="card"><b>Gratis</b><span>Klima-Gießplan · Erinnerungen · Frostwarnung ·
+        195 Arten · Tagebuch · Statistik · Widget · bis zu 5 Pflanzen</span></div>
+      <div class="card"><b>Sprout+</b><span>Unbegrenzt viele Pflanzen · Pflanzen-Doktor ·
+        Lichtmesser · Foto-Bestimmung.<br>3,99 €/Monat · 24,99 €/Jahr (7 Tage gratis testen) ·
+        59,99 € einmalig</span></div>
+    </div>
+  </section>
+
+  <section id="support">
+    <h3>Support</h3>
+    <p class="sub">Fragen, Problem oder Feature-Wunsch? Schreib uns — wir antworten so schnell wie möglich.</p>
     <a class="btn" href="mailto:sprout.plantcare@gmail.com?subject=Sprout%20Support">✉️ sprout.plantcare@gmail.com</a>
 
-    <h3>Häufige Fragen</h3>
+    <h4>Häufige Fragen</h4>
     <details><summary>Warum ändert sich mein Gießintervall?</summary>
       <p>Das ist Sprouts Kernfunktion: Das Intervall passt sich an Luftfeuchtigkeit, Temperatur, Jahreszeit,
       Tageslicht und Regen an. Tippe bei einer Pflanze auf „Warum dieser Plan?“, um die Begründung zu sehen.</p></details>
     <details><summary>Sprout zeigt kein Klima an.</summary>
       <p>Erlaube den Standortzugriff (Einstellungen → Sprout → Standort) und prüfe die Internetverbindung.
       Alternativ kannst du in den Sprout-Einstellungen eine manuelle Luftfeuchtigkeit setzen.</p></details>
+    <details><summary>Meine Pflanze fehlt in der Bibliothek.</summary>
+      <p>Schreib uns die Art — wir nehmen sie in ein kommendes Update auf. Bis dahin kannst du die Pflanze
+      manuell anlegen und die Pflegewerte selbst setzen; Sprout passt den Plan trotzdem ans Klima an.</p></details>
     <details><summary>Wie lösche ich meine Daten?</summary>
       <p>Alle Daten liegen nur auf deinem Gerät. Lösche einzelne Pflanzen in der App — oder deinstalliere
       die App, um alles zu entfernen.</p></details>
 
     <hr class="lang-divider">
 
-    <h2>🇬🇧 Support</h2>
-    <p><strong>Sprout</strong> is a plant-care app for iPhone that adapts your watering schedule to your
-    real climate — humidity, temperature, season, daylight and rain. Private by design: your data stays
-    on your device.</p>
-
-    <p>Questions, problems or feature requests? Drop us a line:</p>
+    <h3>Support (English)</h3>
+    <p class="sub"><strong>Sprout</strong> is a plant-care app for iPhone that adapts your watering schedule
+    to your local climate — humidity, temperature, season, daylight and rain — and explains every adjustment.
+    Private by design: your data stays on your device.</p>
     <a class="btn" href="mailto:sprout.plantcare@gmail.com?subject=Sprout%20Support">✉️ sprout.plantcare@gmail.com</a>
 
-    <h3>FAQ</h3>
+    <h4>FAQ</h4>
     <details><summary>Why does my watering interval change?</summary>
       <p>That’s Sprout’s core feature: the interval adapts to humidity, temperature, season, daylight and rain.
       Tap “Why this schedule?” on any plant to see the reasoning.</p></details>
     <details><summary>Sprout shows no climate data.</summary>
       <p>Allow location access (Settings → Sprout → Location) and check your internet connection.
       You can also set a manual humidity in Sprout’s settings.</p></details>
+    <details><summary>My plant is missing from the library.</summary>
+      <p>Send us the species — we’ll add it in a future update. Until then you can add the plant manually and
+      set its care values yourself; Sprout still adapts the schedule to your climate.</p></details>
     <details><summary>How do I delete my data?</summary>
       <p>All data lives only on your device. Delete individual plants in the app — or uninstall the app
       to remove everything.</p></details>
-  </div>
+  </section>
 
-  <div class="card" id="impressum">
-    <h2>Impressum / Anbieterkennzeichnung</h2>
-    <p>Anjo Wolfinger<br>
-    Padergross 29<br>
-    9496 Balzers<br>
-    Liechtenstein<br>
-    E-Mail: <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a></p>
-    <p lang="en"><em>Legal notice / provider identification:</em> Anjo Wolfinger, Padergross 29, 9496 Balzers, Liechtenstein —
-    <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a></p>
-  </div>
+  <section id="impressum">
+    <h3>Impressum / Anbieterkennzeichnung</h3>
+    <div class="card">
+      <p>Anjo Wolfinger<br>
+      Padergross 29<br>
+      9496 Balzers<br>
+      Liechtenstein<br>
+      E-Mail: <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a></p>
+      <p lang="en"><em>Legal notice / provider identification:</em> Anjo Wolfinger, Padergross 29, 9496 Balzers, Liechtenstein —
+      <a href="mailto:sprout.plantcare@gmail.com">sprout.plantcare@gmail.com</a></p>
+    </div>
+  </section>
 
-  <footer>Sprout 🌱 — <a href="privacy.html">Datenschutz / Privacy</a> · <a href="#impressum">Impressum</a></footer>
+  <footer>Sprout 🌱 — <a href="privacy.html">Datenschutz / Privacy</a> · <a href="#impressum">Impressum</a> ·
+  Wetterdaten: Apple Weather</footer>
 </div>
 </body>
 </html>
